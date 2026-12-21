@@ -21,13 +21,11 @@ with st.sidebar:
         ],
     )
 
-    uploaded_file = None
-    if source_mode == "Upload Custom .log / .txt File":
-        uploaded_file = st.file_uploader(
-            "📤 Drag & drop or browse a server log file",
-            type=["log", "txt"],
-            help="Drop your .log or .txt file here, then click Analyze Logs.",
-        )
+    uploaded_file = st.file_uploader(
+        "📤 Drag & drop or browse a server log file",
+        type=["log", "txt"],
+        help="Drop your .log or .txt file here, then click Analyze & Triage Logs.",
+    )
 
     analyze_clicked = st.button("🚀 Analyze & Triage Logs", type="primary", use_container_width=True)
 
